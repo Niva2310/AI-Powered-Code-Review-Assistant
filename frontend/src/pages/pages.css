@@ -1,0 +1,34 @@
+/* ── Dashboard ─────────────────────────────────────────────── */
+.service-icon-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.service-icon-wrap.color-green  { background: rgba(61,220,132,0.12);  color: var(--accent-green); }
+.service-icon-wrap.color-blue   { background: rgba(74,158,255,0.12);   color: var(--accent-blue); }
+.service-icon-wrap.color-amber  { background: rgba(245,166,35,0.12);   color: var(--accent-amber); }
+.service-icon-wrap.color-red    { background: rgba(255,95,109,0.12);   color: var(--accent-red); }
+.service-icon-wrap.color-purple { background: rgba(181,123,247,0.12);  color: var(--accent-purple); }
+
+/* ── Repositories ──────────────────────────────────────────── */
+.repo-card {
+  border: 1px solid var(--border);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.repo-card:hover { border-color: var(--border-bright); background: var(--bg-2); }
+.repo-card.selected { border-color: var(--accent-green); background: rgba(61,220,132,0.04); }
+
+/* ── Notifications ─────────────────────────────────────────── */
+.notif-row {
+  border: 1px solid var(--border);
+  transition: border-color 0.15s;
+}
+
+.notif-row:hover { border-color: var(--border-bright); }
